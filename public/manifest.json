@@ -1,0 +1,8 @@
+{
+  "short_name": "MAHIIX ONE",
+  "name": "MAHIIX ONE — Smart Kirana POS",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#133c29",
+  "background_color": "#133c29"
+}
